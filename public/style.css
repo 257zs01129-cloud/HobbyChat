@@ -9,3 +9,37 @@ p.card-text {
   white-space: pre-wrap;
   word-break: break-all;
 }
+/* ページ全体の背景 */
+body.container {
+  background-color: #f5f7fa;
+}
+
+/* ダークモード時の背景 */
+body.container[data-bs-theme="dark"] {
+  background-color: #212529;
+}
+
+/* 投稿カードのデザイン */
+.card {
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* 検索欄の角を丸くする */
+.input-group .form-control {
+  border-radius: 8px 0 0 8px;
+}
+
+.input-group .btn {
+  border-radius: 0 8px 8px 0;
+}
+
+/* ダークモード時の投稿カード */
+body.container[data-bs-theme="dark"] .card {
+  box-shadow: 0 2px 8px #34495e;
+}
+/* ヘッダーの色 */
+.navbar.bg-primary {
+  background-color: #34495e !important;
+}
